@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ReceiptGate — evidence review</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">✓</div>
+      <div><strong>ReceiptGate</strong><small>Completion evidence</small></div>
+    </div>
+    <div class="topright"><span class="local"><i></i> LOCAL ENGINE</span><span class="version">v0.1</span></div>
+  </header>
+  <main>
+    <section class="intro">
+      <div>
+        <div class="eyebrow">COMPLETION CHECK / 01</div>
+        <h1>Before an agent says “done”.</h1>
+        <p>Check whether the intended action, external receipt and current state agree.<br>Unknown evidence is held; contradictory evidence is blocked.</p>
+      </div>
+      <div class="notice"><span>SIMULATION ONLY</span>All actions and evidence here are synthetic. No messages, bookings or files are changed.</div>
+    </section>
+    <div class="workspace">
+      <aside class="panel scenario-panel">
+        <div class="panel-head"><div><span class="eyebrow">01 / SELECT</span><h2>Scenarios</h2></div><span class="counter">07</span></div>
+        <div id="examples" class="scenario-list" aria-label="Example scenarios"></div>
+        <p class="aside-note">Choose a scenario, inspect its inputs, or edit the JSON. The same local evaluator runs each time.</p>
+      </aside>
+      <div class="main-column">
+        <section class="panel evidence-panel">
+          <div class="panel-head"><div><span class="eyebrow">02 / INSPECT</span><h2 id="scenario-title">Loading evidence…</h2></div><span id="operation-tag" class="chip">—</span></div>
+          <div class="evidence-grid">
+            <article class="evidence-card">
+              <div class="card-label"><b>1</b> Intent</div>
+              <span class="caption">Expected effect</span><div class="datum" id="intent-operation">—</div>
+              <span class="caption">Target</span><div class="mono" id="intent-target">—</div>
+              <span class="caption">Base revision</span><div class="mono" id="intent-version">—</div>
+            </article>
+            <article class="evidence-card">
+              <div class="card-label"><b>2</b> Claim</div>
+              <span class="caption">Agent report</span><div class="datum" id="claim-status">—</div>
+              <span class="caption">Target</span><div class="mono" id="claim-target">—</div>
+              <span class="caption">Action ID</span><div class="mono" id="claim-id">—</div>
+            </article>
+            <article class="evidence-card">
+              <div class="card-label"><b>3</b> Receipt</div>
+              <span class="caption">Workflow</span><div class="datum" id="receipt-status">—</div>
+              <span class="caption">Outcome · revision</span><div class="mono" id="receipt-outcome">—</div>
+              <span class="caption">Receipt ID</span><div class="mono" id="receipt-id">—</div>
+            </article>
+            <article class="evidence-card">
+              <div class="card-label"><b>4</b> Read-back</div>
+              <span class="caption">Current outcome</span><div class="datum" id="state-outcome">—</div>
+              <span class="caption">Observation age</span><div class="mono" id="state-age">—</div>
+              <span class="caption">Revision</span><div class="mono" id="state-version">—</div>
+            </article>
+          </div>
+          <div class="actionbar">
+            <button id="run" class="primary">Verify evidence <span>→</span></button>
+            <button id="reset" class="secondary">Reset</button>
+            <span id="dirty" class="dirty" aria-live="polite"></span>
+          </div>
+          <details class="editor"><summary>Inspect or edit snapshot JSON</summary><textarea id="json" spellcheck="false" aria-label="Snapshot JSON" rows="15"></textarea><p>Only normalized evidence from trusted host adapters should be used outside this demo.</p></details>
+        </section>
+        <section class="panel result-panel" id="result">
+          <div class="panel-head"><div><span class="eyebrow">03 / DECISION</span><h2>Evidence review</h2></div><div id="verdict" class="verdict idle" aria-live="polite">WAITING</div></div>
+          <div id="decision-summary" class="decision-summary">Run the verifier to review this evidence.</div>
+          <div class="result-meta"><span id="reason-code">—</span><span>Audit fingerprint: <code id="audit-id">—</code></span></div>
+          <div class="comparison"><span>Receipt lifecycle only</span><strong id="baseline">—</strong></div>
+          <details id="check-details" class="checks" open><summary>Evaluation trace <span id="check-count"></span></summary><ol id="checks"></ol></details>
+        </section>
+      </div>
+    </div>
+    <section class="panel benchmark">
+      <div class="panel-head"><div><span class="eyebrow">04 / TEST COVERAGE</span><h2>Frozen synthetic benchmark</h2><p id="benchmark-notice">Loading test data…</p></div><div id="case-number" class="large-number">—</div></div>
+      <div class="bench-grid" id="bench-grid"></div>
+      <p class="bench-note">The fixtures encode the intended contract. Results are implementation checks, not estimates of production, model, or security performance. No AI calls are made.</p>
+    </section>
+  </main>
+  <footer><span>ReceiptGate · Dibyanshu Singh</span><span>Local prototype · MIT · AI-assisted development</span></footer>
+</body>
+</html>

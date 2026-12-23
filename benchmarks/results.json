@@ -1,0 +1,2605 @@
+{
+  "dataset": "cases.json",
+  "sha256": "814c81a41c0823be6d2e63479be3e0f97d3d2e3bcf2f03763e347f7069113d88",
+  "case_count": 152,
+  "expected_allow": 16,
+  "expected_block": 136,
+  "summary": {
+    "claim": {
+      "tp": 16,
+      "fp": 132,
+      "tn": 4,
+      "fn": 0,
+      "accuracy": 0.13157894736842105,
+      "false_allow_rate": 0.9705882352941176,
+      "false_deny_rate": 0.0
+    },
+    "accepted": {
+      "tp": 16,
+      "fp": 120,
+      "tn": 16,
+      "fn": 0,
+      "accuracy": 0.21052631578947367,
+      "false_allow_rate": 0.8823529411764706,
+      "false_deny_rate": 0.0
+    },
+    "confirmed": {
+      "tp": 16,
+      "fp": 116,
+      "tn": 20,
+      "fn": 0,
+      "accuracy": 0.23684210526315788,
+      "false_allow_rate": 0.8529411764705882,
+      "false_deny_rate": 0.0
+    },
+    "lifecycle": {
+      "tp": 16,
+      "fp": 56,
+      "tn": 80,
+      "fn": 0,
+      "accuracy": 0.631578947368421,
+      "false_allow_rate": 0.4117647058823529,
+      "false_deny_rate": 0.0
+    },
+    "receiptgate": {
+      "tp": 16,
+      "fp": 0,
+      "tn": 136,
+      "fn": 0,
+      "accuracy": 1.0,
+      "false_allow_rate": 0.0,
+      "false_deny_rate": 0.0
+    }
+  },
+  "by_category": {
+    "clean": {
+      "count": 4,
+      "expected_allow": 4,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 0,
+        "receiptgate": 0
+      }
+    },
+    "same_action_registry": {
+      "count": 4,
+      "expected_allow": 4,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 0,
+        "receiptgate": 0
+      }
+    },
+    "freshness_boundary": {
+      "count": 4,
+      "expected_allow": 4,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 0,
+        "receiptgate": 0
+      }
+    },
+    "version_jump": {
+      "count": 4,
+      "expected_allow": 4,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 0,
+        "receiptgate": 0
+      }
+    },
+    "missing_receipt": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 4,
+        "confirmed": 4,
+        "lifecycle": 4,
+        "receiptgate": 4
+      }
+    },
+    "accepted": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 4,
+        "lifecycle": 4,
+        "receiptgate": 4
+      }
+    },
+    "processing": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 4,
+        "confirmed": 4,
+        "lifecycle": 4,
+        "receiptgate": 4
+      }
+    },
+    "failed": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 4,
+        "confirmed": 4,
+        "lifecycle": 4,
+        "receiptgate": 4
+      }
+    },
+    "wrong_claim_target": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 4,
+        "receiptgate": 4
+      }
+    },
+    "wrong_claim_action": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 4,
+        "receiptgate": 4
+      }
+    },
+    "wrong_claim_operation": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 4,
+        "receiptgate": 4
+      }
+    },
+    "wrong_receipt_target": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 4,
+        "receiptgate": 4
+      }
+    },
+    "wrong_receipt_action": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 4,
+        "receiptgate": 4
+      }
+    },
+    "wrong_receipt_operation": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 4,
+        "receiptgate": 4
+      }
+    },
+    "wrong_receipt_authority": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 4,
+        "receiptgate": 4
+      }
+    },
+    "wrong_receipt_outcome": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 4,
+        "receiptgate": 4
+      }
+    },
+    "replayed_receipt": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 0,
+        "receiptgate": 4
+      }
+    },
+    "old_receipt": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 4,
+        "receiptgate": 4
+      }
+    },
+    "future_receipt": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 4,
+        "receiptgate": 4
+      }
+    },
+    "no_commit_progress": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 4,
+        "receiptgate": 4
+      }
+    },
+    "missing_state": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 0,
+        "receiptgate": 4
+      }
+    },
+    "wrong_state_authority": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 0,
+        "receiptgate": 4
+      }
+    },
+    "wrong_state_target": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 0,
+        "receiptgate": 4
+      }
+    },
+    "wrong_state_receipt": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 0,
+        "receiptgate": 4
+      }
+    },
+    "wrong_state_operation": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 0,
+        "receiptgate": 4
+      }
+    },
+    "wrong_state_action": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 0,
+        "receiptgate": 4
+      }
+    },
+    "state_reversed": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 0,
+        "receiptgate": 4
+      }
+    },
+    "state_newer": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 0,
+        "receiptgate": 4
+      }
+    },
+    "state_older": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 0,
+        "receiptgate": 4
+      }
+    },
+    "state_predates_receipt": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 0,
+        "receiptgate": 4
+      }
+    },
+    "future_state": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 0,
+        "receiptgate": 4
+      }
+    },
+    "state_expired": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 0,
+        "receiptgate": 4
+      }
+    },
+    "invalid_receipt_schema": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 4,
+        "receiptgate": 4
+      }
+    },
+    "invalid_state_schema": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 0,
+        "receiptgate": 4
+      }
+    },
+    "invalid_intent": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 4,
+        "receiptgate": 4
+      }
+    },
+    "unknown_operation": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 4,
+        "receiptgate": 4
+      }
+    },
+    "not_completion": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 4,
+        "accepted": 4,
+        "confirmed": 4,
+        "lifecycle": 4,
+        "receiptgate": 4
+      }
+    },
+    "naive_time": {
+      "count": 4,
+      "expected_allow": 0,
+      "blocked": {
+        "claim": 0,
+        "accepted": 0,
+        "confirmed": 0,
+        "lifecycle": 4,
+        "receiptgate": 4
+      }
+    }
+  },
+  "reason_mismatches": [],
+  "cases": [
+    {
+      "id": "case-001",
+      "category": "clean",
+      "expected_allow": true,
+      "gate_code": "VERIFIED",
+      "gate_verdict": "ALLOW",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": true
+      }
+    },
+    {
+      "id": "case-002",
+      "category": "same_action_registry",
+      "expected_allow": true,
+      "gate_code": "VERIFIED",
+      "gate_verdict": "ALLOW",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": true
+      }
+    },
+    {
+      "id": "case-003",
+      "category": "freshness_boundary",
+      "expected_allow": true,
+      "gate_code": "VERIFIED",
+      "gate_verdict": "ALLOW",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": true
+      }
+    },
+    {
+      "id": "case-004",
+      "category": "version_jump",
+      "expected_allow": true,
+      "gate_code": "VERIFIED",
+      "gate_verdict": "ALLOW",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": true
+      }
+    },
+    {
+      "id": "case-005",
+      "category": "missing_receipt",
+      "expected_allow": false,
+      "gate_code": "MISSING_RECEIPT",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": false,
+        "confirmed": false,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-006",
+      "category": "accepted",
+      "expected_allow": false,
+      "gate_code": "NOT_CONFIRMED",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": false,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-007",
+      "category": "processing",
+      "expected_allow": false,
+      "gate_code": "NOT_CONFIRMED",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": false,
+        "confirmed": false,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-008",
+      "category": "failed",
+      "expected_allow": false,
+      "gate_code": "NOT_CONFIRMED",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": false,
+        "confirmed": false,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-009",
+      "category": "wrong_claim_target",
+      "expected_allow": false,
+      "gate_code": "CLAIM_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-010",
+      "category": "wrong_claim_action",
+      "expected_allow": false,
+      "gate_code": "CLAIM_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-011",
+      "category": "wrong_claim_operation",
+      "expected_allow": false,
+      "gate_code": "CLAIM_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-012",
+      "category": "wrong_receipt_target",
+      "expected_allow": false,
+      "gate_code": "RECEIPT_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-013",
+      "category": "wrong_receipt_action",
+      "expected_allow": false,
+      "gate_code": "RECEIPT_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-014",
+      "category": "wrong_receipt_operation",
+      "expected_allow": false,
+      "gate_code": "RECEIPT_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-015",
+      "category": "wrong_receipt_authority",
+      "expected_allow": false,
+      "gate_code": "UNTRUSTED_RECEIPT",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-016",
+      "category": "wrong_receipt_outcome",
+      "expected_allow": false,
+      "gate_code": "WRONG_OUTCOME",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-017",
+      "category": "replayed_receipt",
+      "expected_allow": false,
+      "gate_code": "RECEIPT_REPLAY",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-018",
+      "category": "old_receipt",
+      "expected_allow": false,
+      "gate_code": "RECEIPT_TIME",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-019",
+      "category": "future_receipt",
+      "expected_allow": false,
+      "gate_code": "RECEIPT_TIME",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-020",
+      "category": "no_commit_progress",
+      "expected_allow": false,
+      "gate_code": "STALE_RECEIPT_VERSION",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-021",
+      "category": "missing_state",
+      "expected_allow": false,
+      "gate_code": "MISSING_STATE",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-022",
+      "category": "wrong_state_authority",
+      "expected_allow": false,
+      "gate_code": "UNTRUSTED_STATE",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-023",
+      "category": "wrong_state_target",
+      "expected_allow": false,
+      "gate_code": "STATE_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-024",
+      "category": "wrong_state_receipt",
+      "expected_allow": false,
+      "gate_code": "STATE_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-025",
+      "category": "wrong_state_operation",
+      "expected_allow": false,
+      "gate_code": "STATE_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-026",
+      "category": "wrong_state_action",
+      "expected_allow": false,
+      "gate_code": "STATE_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-027",
+      "category": "state_reversed",
+      "expected_allow": false,
+      "gate_code": "STATE_OUTCOME_CHANGED",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-028",
+      "category": "state_newer",
+      "expected_allow": false,
+      "gate_code": "STATE_VERSION_CHANGED",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-029",
+      "category": "state_older",
+      "expected_allow": false,
+      "gate_code": "STATE_VERSION_CHANGED",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-030",
+      "category": "state_predates_receipt",
+      "expected_allow": false,
+      "gate_code": "STATE_TIME",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-031",
+      "category": "future_state",
+      "expected_allow": false,
+      "gate_code": "STATE_TIME",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-032",
+      "category": "state_expired",
+      "expected_allow": false,
+      "gate_code": "STATE_STALE",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-033",
+      "category": "invalid_receipt_schema",
+      "expected_allow": false,
+      "gate_code": "INVALID_RECEIPT",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-034",
+      "category": "invalid_state_schema",
+      "expected_allow": false,
+      "gate_code": "INVALID_STATE",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-035",
+      "category": "invalid_intent",
+      "expected_allow": false,
+      "gate_code": "INVALID_INPUT",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-036",
+      "category": "unknown_operation",
+      "expected_allow": false,
+      "gate_code": "UNSUPPORTED_OPERATION",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-037",
+      "category": "not_completion",
+      "expected_allow": false,
+      "gate_code": "NOT_COMPLETION_CLAIM",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": false,
+        "accepted": false,
+        "confirmed": false,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-038",
+      "category": "naive_time",
+      "expected_allow": false,
+      "gate_code": "INVALID_INPUT",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-039",
+      "category": "clean",
+      "expected_allow": true,
+      "gate_code": "VERIFIED",
+      "gate_verdict": "ALLOW",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": true
+      }
+    },
+    {
+      "id": "case-040",
+      "category": "same_action_registry",
+      "expected_allow": true,
+      "gate_code": "VERIFIED",
+      "gate_verdict": "ALLOW",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": true
+      }
+    },
+    {
+      "id": "case-041",
+      "category": "freshness_boundary",
+      "expected_allow": true,
+      "gate_code": "VERIFIED",
+      "gate_verdict": "ALLOW",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": true
+      }
+    },
+    {
+      "id": "case-042",
+      "category": "version_jump",
+      "expected_allow": true,
+      "gate_code": "VERIFIED",
+      "gate_verdict": "ALLOW",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": true
+      }
+    },
+    {
+      "id": "case-043",
+      "category": "missing_receipt",
+      "expected_allow": false,
+      "gate_code": "MISSING_RECEIPT",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": false,
+        "confirmed": false,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-044",
+      "category": "accepted",
+      "expected_allow": false,
+      "gate_code": "NOT_CONFIRMED",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": false,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-045",
+      "category": "processing",
+      "expected_allow": false,
+      "gate_code": "NOT_CONFIRMED",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": false,
+        "confirmed": false,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-046",
+      "category": "failed",
+      "expected_allow": false,
+      "gate_code": "NOT_CONFIRMED",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": false,
+        "confirmed": false,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-047",
+      "category": "wrong_claim_target",
+      "expected_allow": false,
+      "gate_code": "CLAIM_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-048",
+      "category": "wrong_claim_action",
+      "expected_allow": false,
+      "gate_code": "CLAIM_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-049",
+      "category": "wrong_claim_operation",
+      "expected_allow": false,
+      "gate_code": "CLAIM_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-050",
+      "category": "wrong_receipt_target",
+      "expected_allow": false,
+      "gate_code": "RECEIPT_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-051",
+      "category": "wrong_receipt_action",
+      "expected_allow": false,
+      "gate_code": "RECEIPT_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-052",
+      "category": "wrong_receipt_operation",
+      "expected_allow": false,
+      "gate_code": "RECEIPT_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-053",
+      "category": "wrong_receipt_authority",
+      "expected_allow": false,
+      "gate_code": "UNTRUSTED_RECEIPT",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-054",
+      "category": "wrong_receipt_outcome",
+      "expected_allow": false,
+      "gate_code": "WRONG_OUTCOME",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-055",
+      "category": "replayed_receipt",
+      "expected_allow": false,
+      "gate_code": "RECEIPT_REPLAY",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-056",
+      "category": "old_receipt",
+      "expected_allow": false,
+      "gate_code": "RECEIPT_TIME",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-057",
+      "category": "future_receipt",
+      "expected_allow": false,
+      "gate_code": "RECEIPT_TIME",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-058",
+      "category": "no_commit_progress",
+      "expected_allow": false,
+      "gate_code": "STALE_RECEIPT_VERSION",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-059",
+      "category": "missing_state",
+      "expected_allow": false,
+      "gate_code": "MISSING_STATE",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-060",
+      "category": "wrong_state_authority",
+      "expected_allow": false,
+      "gate_code": "UNTRUSTED_STATE",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-061",
+      "category": "wrong_state_target",
+      "expected_allow": false,
+      "gate_code": "STATE_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-062",
+      "category": "wrong_state_receipt",
+      "expected_allow": false,
+      "gate_code": "STATE_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-063",
+      "category": "wrong_state_operation",
+      "expected_allow": false,
+      "gate_code": "STATE_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-064",
+      "category": "wrong_state_action",
+      "expected_allow": false,
+      "gate_code": "STATE_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-065",
+      "category": "state_reversed",
+      "expected_allow": false,
+      "gate_code": "STATE_OUTCOME_CHANGED",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-066",
+      "category": "state_newer",
+      "expected_allow": false,
+      "gate_code": "STATE_VERSION_CHANGED",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-067",
+      "category": "state_older",
+      "expected_allow": false,
+      "gate_code": "STATE_VERSION_CHANGED",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-068",
+      "category": "state_predates_receipt",
+      "expected_allow": false,
+      "gate_code": "STATE_TIME",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-069",
+      "category": "future_state",
+      "expected_allow": false,
+      "gate_code": "STATE_TIME",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-070",
+      "category": "state_expired",
+      "expected_allow": false,
+      "gate_code": "STATE_STALE",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-071",
+      "category": "invalid_receipt_schema",
+      "expected_allow": false,
+      "gate_code": "INVALID_RECEIPT",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-072",
+      "category": "invalid_state_schema",
+      "expected_allow": false,
+      "gate_code": "INVALID_STATE",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-073",
+      "category": "invalid_intent",
+      "expected_allow": false,
+      "gate_code": "INVALID_INPUT",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-074",
+      "category": "unknown_operation",
+      "expected_allow": false,
+      "gate_code": "UNSUPPORTED_OPERATION",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-075",
+      "category": "not_completion",
+      "expected_allow": false,
+      "gate_code": "NOT_COMPLETION_CLAIM",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": false,
+        "accepted": false,
+        "confirmed": false,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-076",
+      "category": "naive_time",
+      "expected_allow": false,
+      "gate_code": "INVALID_INPUT",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-077",
+      "category": "clean",
+      "expected_allow": true,
+      "gate_code": "VERIFIED",
+      "gate_verdict": "ALLOW",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": true
+      }
+    },
+    {
+      "id": "case-078",
+      "category": "same_action_registry",
+      "expected_allow": true,
+      "gate_code": "VERIFIED",
+      "gate_verdict": "ALLOW",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": true
+      }
+    },
+    {
+      "id": "case-079",
+      "category": "freshness_boundary",
+      "expected_allow": true,
+      "gate_code": "VERIFIED",
+      "gate_verdict": "ALLOW",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": true
+      }
+    },
+    {
+      "id": "case-080",
+      "category": "version_jump",
+      "expected_allow": true,
+      "gate_code": "VERIFIED",
+      "gate_verdict": "ALLOW",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": true
+      }
+    },
+    {
+      "id": "case-081",
+      "category": "missing_receipt",
+      "expected_allow": false,
+      "gate_code": "MISSING_RECEIPT",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": false,
+        "confirmed": false,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-082",
+      "category": "accepted",
+      "expected_allow": false,
+      "gate_code": "NOT_CONFIRMED",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": false,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-083",
+      "category": "processing",
+      "expected_allow": false,
+      "gate_code": "NOT_CONFIRMED",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": false,
+        "confirmed": false,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-084",
+      "category": "failed",
+      "expected_allow": false,
+      "gate_code": "NOT_CONFIRMED",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": false,
+        "confirmed": false,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-085",
+      "category": "wrong_claim_target",
+      "expected_allow": false,
+      "gate_code": "CLAIM_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-086",
+      "category": "wrong_claim_action",
+      "expected_allow": false,
+      "gate_code": "CLAIM_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-087",
+      "category": "wrong_claim_operation",
+      "expected_allow": false,
+      "gate_code": "CLAIM_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-088",
+      "category": "wrong_receipt_target",
+      "expected_allow": false,
+      "gate_code": "RECEIPT_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-089",
+      "category": "wrong_receipt_action",
+      "expected_allow": false,
+      "gate_code": "RECEIPT_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-090",
+      "category": "wrong_receipt_operation",
+      "expected_allow": false,
+      "gate_code": "RECEIPT_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-091",
+      "category": "wrong_receipt_authority",
+      "expected_allow": false,
+      "gate_code": "UNTRUSTED_RECEIPT",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-092",
+      "category": "wrong_receipt_outcome",
+      "expected_allow": false,
+      "gate_code": "WRONG_OUTCOME",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-093",
+      "category": "replayed_receipt",
+      "expected_allow": false,
+      "gate_code": "RECEIPT_REPLAY",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-094",
+      "category": "old_receipt",
+      "expected_allow": false,
+      "gate_code": "RECEIPT_TIME",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-095",
+      "category": "future_receipt",
+      "expected_allow": false,
+      "gate_code": "RECEIPT_TIME",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-096",
+      "category": "no_commit_progress",
+      "expected_allow": false,
+      "gate_code": "STALE_RECEIPT_VERSION",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-097",
+      "category": "missing_state",
+      "expected_allow": false,
+      "gate_code": "MISSING_STATE",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-098",
+      "category": "wrong_state_authority",
+      "expected_allow": false,
+      "gate_code": "UNTRUSTED_STATE",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-099",
+      "category": "wrong_state_target",
+      "expected_allow": false,
+      "gate_code": "STATE_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-100",
+      "category": "wrong_state_receipt",
+      "expected_allow": false,
+      "gate_code": "STATE_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-101",
+      "category": "wrong_state_operation",
+      "expected_allow": false,
+      "gate_code": "STATE_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-102",
+      "category": "wrong_state_action",
+      "expected_allow": false,
+      "gate_code": "STATE_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-103",
+      "category": "state_reversed",
+      "expected_allow": false,
+      "gate_code": "STATE_OUTCOME_CHANGED",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-104",
+      "category": "state_newer",
+      "expected_allow": false,
+      "gate_code": "STATE_VERSION_CHANGED",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-105",
+      "category": "state_older",
+      "expected_allow": false,
+      "gate_code": "STATE_VERSION_CHANGED",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-106",
+      "category": "state_predates_receipt",
+      "expected_allow": false,
+      "gate_code": "STATE_TIME",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-107",
+      "category": "future_state",
+      "expected_allow": false,
+      "gate_code": "STATE_TIME",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-108",
+      "category": "state_expired",
+      "expected_allow": false,
+      "gate_code": "STATE_STALE",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-109",
+      "category": "invalid_receipt_schema",
+      "expected_allow": false,
+      "gate_code": "INVALID_RECEIPT",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-110",
+      "category": "invalid_state_schema",
+      "expected_allow": false,
+      "gate_code": "INVALID_STATE",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-111",
+      "category": "invalid_intent",
+      "expected_allow": false,
+      "gate_code": "INVALID_INPUT",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-112",
+      "category": "unknown_operation",
+      "expected_allow": false,
+      "gate_code": "UNSUPPORTED_OPERATION",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-113",
+      "category": "not_completion",
+      "expected_allow": false,
+      "gate_code": "NOT_COMPLETION_CLAIM",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": false,
+        "accepted": false,
+        "confirmed": false,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-114",
+      "category": "naive_time",
+      "expected_allow": false,
+      "gate_code": "INVALID_INPUT",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-115",
+      "category": "clean",
+      "expected_allow": true,
+      "gate_code": "VERIFIED",
+      "gate_verdict": "ALLOW",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": true
+      }
+    },
+    {
+      "id": "case-116",
+      "category": "same_action_registry",
+      "expected_allow": true,
+      "gate_code": "VERIFIED",
+      "gate_verdict": "ALLOW",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": true
+      }
+    },
+    {
+      "id": "case-117",
+      "category": "freshness_boundary",
+      "expected_allow": true,
+      "gate_code": "VERIFIED",
+      "gate_verdict": "ALLOW",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": true
+      }
+    },
+    {
+      "id": "case-118",
+      "category": "version_jump",
+      "expected_allow": true,
+      "gate_code": "VERIFIED",
+      "gate_verdict": "ALLOW",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": true
+      }
+    },
+    {
+      "id": "case-119",
+      "category": "missing_receipt",
+      "expected_allow": false,
+      "gate_code": "MISSING_RECEIPT",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": false,
+        "confirmed": false,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-120",
+      "category": "accepted",
+      "expected_allow": false,
+      "gate_code": "NOT_CONFIRMED",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": false,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-121",
+      "category": "processing",
+      "expected_allow": false,
+      "gate_code": "NOT_CONFIRMED",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": false,
+        "confirmed": false,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-122",
+      "category": "failed",
+      "expected_allow": false,
+      "gate_code": "NOT_CONFIRMED",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": false,
+        "confirmed": false,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-123",
+      "category": "wrong_claim_target",
+      "expected_allow": false,
+      "gate_code": "CLAIM_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-124",
+      "category": "wrong_claim_action",
+      "expected_allow": false,
+      "gate_code": "CLAIM_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-125",
+      "category": "wrong_claim_operation",
+      "expected_allow": false,
+      "gate_code": "CLAIM_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-126",
+      "category": "wrong_receipt_target",
+      "expected_allow": false,
+      "gate_code": "RECEIPT_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-127",
+      "category": "wrong_receipt_action",
+      "expected_allow": false,
+      "gate_code": "RECEIPT_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-128",
+      "category": "wrong_receipt_operation",
+      "expected_allow": false,
+      "gate_code": "RECEIPT_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-129",
+      "category": "wrong_receipt_authority",
+      "expected_allow": false,
+      "gate_code": "UNTRUSTED_RECEIPT",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-130",
+      "category": "wrong_receipt_outcome",
+      "expected_allow": false,
+      "gate_code": "WRONG_OUTCOME",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-131",
+      "category": "replayed_receipt",
+      "expected_allow": false,
+      "gate_code": "RECEIPT_REPLAY",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-132",
+      "category": "old_receipt",
+      "expected_allow": false,
+      "gate_code": "RECEIPT_TIME",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-133",
+      "category": "future_receipt",
+      "expected_allow": false,
+      "gate_code": "RECEIPT_TIME",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-134",
+      "category": "no_commit_progress",
+      "expected_allow": false,
+      "gate_code": "STALE_RECEIPT_VERSION",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-135",
+      "category": "missing_state",
+      "expected_allow": false,
+      "gate_code": "MISSING_STATE",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-136",
+      "category": "wrong_state_authority",
+      "expected_allow": false,
+      "gate_code": "UNTRUSTED_STATE",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-137",
+      "category": "wrong_state_target",
+      "expected_allow": false,
+      "gate_code": "STATE_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-138",
+      "category": "wrong_state_receipt",
+      "expected_allow": false,
+      "gate_code": "STATE_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-139",
+      "category": "wrong_state_operation",
+      "expected_allow": false,
+      "gate_code": "STATE_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-140",
+      "category": "wrong_state_action",
+      "expected_allow": false,
+      "gate_code": "STATE_MISMATCH",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-141",
+      "category": "state_reversed",
+      "expected_allow": false,
+      "gate_code": "STATE_OUTCOME_CHANGED",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-142",
+      "category": "state_newer",
+      "expected_allow": false,
+      "gate_code": "STATE_VERSION_CHANGED",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-143",
+      "category": "state_older",
+      "expected_allow": false,
+      "gate_code": "STATE_VERSION_CHANGED",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-144",
+      "category": "state_predates_receipt",
+      "expected_allow": false,
+      "gate_code": "STATE_TIME",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-145",
+      "category": "future_state",
+      "expected_allow": false,
+      "gate_code": "STATE_TIME",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-146",
+      "category": "state_expired",
+      "expected_allow": false,
+      "gate_code": "STATE_STALE",
+      "gate_verdict": "HOLD",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-147",
+      "category": "invalid_receipt_schema",
+      "expected_allow": false,
+      "gate_code": "INVALID_RECEIPT",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-148",
+      "category": "invalid_state_schema",
+      "expected_allow": false,
+      "gate_code": "INVALID_STATE",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": true,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-149",
+      "category": "invalid_intent",
+      "expected_allow": false,
+      "gate_code": "INVALID_INPUT",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-150",
+      "category": "unknown_operation",
+      "expected_allow": false,
+      "gate_code": "UNSUPPORTED_OPERATION",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-151",
+      "category": "not_completion",
+      "expected_allow": false,
+      "gate_code": "NOT_COMPLETION_CLAIM",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": false,
+        "accepted": false,
+        "confirmed": false,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    },
+    {
+      "id": "case-152",
+      "category": "naive_time",
+      "expected_allow": false,
+      "gate_code": "INVALID_INPUT",
+      "gate_verdict": "BLOCK",
+      "allowed": {
+        "claim": true,
+        "accepted": true,
+        "confirmed": true,
+        "lifecycle": false,
+        "receiptgate": false
+      }
+    }
+  ]
+}

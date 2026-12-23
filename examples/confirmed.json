@@ -1,0 +1,38 @@
+{
+  "intent": {
+    "action_id": "email.send:action-001",
+    "operation": "email.send",
+    "target": "mailto:example@example.test",
+    "base_version": 1,
+    "requested_at": "2026-12-20T10:11:00Z"
+  },
+  "claim": {
+    "action_id": "email.send:action-001",
+    "operation": "email.send",
+    "target": "mailto:example@example.test",
+    "status": "complete"
+  },
+  "receipt": {
+    "action_id": "email.send:action-001",
+    "operation": "email.send",
+    "target": "mailto:example@example.test",
+    "outcome": "sent",
+    "authority": "mail-api",
+    "receipt_id": "mail-api:r-001",
+    "version": 2,
+    "status": "confirmed",
+    "issued_at": "2026-12-20T10:11:13Z"
+  },
+  "state": {
+    "action_id": "email.send:action-001",
+    "operation": "email.send",
+    "target": "mailto:example@example.test",
+    "outcome": "sent",
+    "authority": "mail-api",
+    "receipt_id": "mail-api:r-001",
+    "version": 2,
+    "observed_at": "2026-12-20T10:18:44Z"
+  },
+  "receipt_registry": {},
+  "evaluated_at": "2026-12-20T10:19:00Z"
+}

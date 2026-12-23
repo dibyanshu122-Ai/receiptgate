@@ -1,0 +1,38 @@
+{
+  "intent": {
+    "action_id": "booking.reserve:action-044",
+    "operation": "booking.reserve",
+    "target": "table:demo-bistro:2026-12-21T19:00Z",
+    "base_version": 2,
+    "requested_at": "2026-12-20T18:04:00Z"
+  },
+  "claim": {
+    "action_id": "booking.reserve:action-044",
+    "operation": "booking.reserve",
+    "target": "table:demo-bistro:2026-12-21T19:00Z",
+    "status": "complete"
+  },
+  "receipt": {
+    "action_id": "booking.reserve:action-044",
+    "operation": "booking.reserve",
+    "target": "table:demo-bistro:2026-12-21T19:00Z",
+    "outcome": "booked",
+    "authority": "booking-api",
+    "receipt_id": "booking-api:r-044",
+    "version": 3,
+    "status": "accepted",
+    "issued_at": "2026-12-20T18:04:16Z"
+  },
+  "state": {
+    "action_id": "booking.reserve:action-044",
+    "operation": "booking.reserve",
+    "target": "table:demo-bistro:2026-12-21T19:00Z",
+    "outcome": "booked",
+    "authority": "booking-api",
+    "receipt_id": "booking-api:r-044",
+    "version": 3,
+    "observed_at": "2026-12-20T18:11:41Z"
+  },
+  "receipt_registry": {},
+  "evaluated_at": "2026-12-20T18:12:00Z"
+}

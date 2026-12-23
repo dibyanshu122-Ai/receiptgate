@@ -1,0 +1,13 @@
+ReceiptGate synthetic benchmark: 152 cases
+Labels: 16 allow, 136 block
+SHA256: 814c81a41c0823be6d2e63479be3e0f97d3d2e3bcf2f03763e347f7069113d88
+
+Method             TP   FP   TN   FN   False allow    False deny
+claim              16  132    4    0         97.1%          0.0%
+accepted           16  120   16    0         88.2%          0.0%
+confirmed          16  116   20    0         85.3%          0.0%
+lifecycle          16   56   80    0         41.2%          0.0%
+receiptgate        16    0  136    0          0.0%          0.0%
+
+Reason code mismatches: 0
+Synthetic, policy-aligned data. Not evidence of model or production performance.

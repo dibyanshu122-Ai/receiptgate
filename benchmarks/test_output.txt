@@ -1,0 +1,43 @@
+test_audit_is_stable_and_order_independent (test_gate.GateTests.test_audit_is_stable_and_order_independent) ... ok
+test_bad_policy_is_fail_closed (test_gate.GateTests.test_bad_policy_is_fail_closed) ... ok
+test_benchmark_counts (test_gate.GateTests.test_benchmark_counts) ... ok
+test_bool_is_not_valid_version (test_gate.GateTests.test_bool_is_not_valid_version) ... ok
+test_conflict_blocks (test_gate.GateTests.test_conflict_blocks) ... ok
+test_evaluation_does_not_mutate_input (test_gate.GateTests.test_evaluation_does_not_mutate_input) ... ok
+test_frozen_contract (test_gate.GateTests.test_frozen_contract) ... ok
+test_malformed_registry_entry (test_gate.GateTests.test_malformed_registry_entry) ... ok
+test_missing_registry_is_fail_closed (test_gate.GateTests.test_missing_registry_is_fail_closed) ... ok
+test_non_object_input (test_gate.GateTests.test_non_object_input) ... ok
+test_pending_is_not_failure (test_gate.GateTests.test_pending_is_not_failure) ... ok
+test_policy_changing_ttl_changes_decision_and_fingerprint (test_gate.GateTests.test_policy_changing_ttl_changes_decision_and_fingerprint) ... ok
+test_replay_blocks (test_gate.GateTests.test_replay_blocks) ... ok
+test_schema_errors (test_gate.GateTests.test_schema_errors) ... ok
+test_unknown_is_held (test_gate.GateTests.test_unknown_is_held) ... ok
+test_valid_example (test_gate.GateTests.test_valid_example) ... ok
+test_benchmark_endpoint (test_http.HTTPTests.test_benchmark_endpoint) ... 127.0.0.1 - - [23/Dec/2026 15:03:51] "GET /api/benchmark HTTP/1.1" 200 -
+ok
+test_examples (test_http.HTTPTests.test_examples) ... 127.0.0.1 - - [23/Dec/2026 15:03:51] "GET /api/examples HTTP/1.1" 200 -
+ok
+test_gate_from_http (test_http.HTTPTests.test_gate_from_http) ... 127.0.0.1 - - [23/Dec/2026 15:03:51] "POST /api/evaluate HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 15:03:51] "POST /api/evaluate HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 15:03:51] "POST /api/evaluate HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 15:03:51] "POST /api/evaluate HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 15:03:51] "POST /api/evaluate HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 15:03:51] "POST /api/evaluate HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 15:03:51] "POST /api/evaluate HTTP/1.1" 200 -
+ok
+test_html_and_assets (test_http.HTTPTests.test_html_and_assets) ... 127.0.0.1 - - [23/Dec/2026 15:03:51] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 15:03:51] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 15:03:51] "GET /style.css HTTP/1.1" 200 -
+ok
+test_malformed_json_rejected (test_http.HTTPTests.test_malformed_json_rejected) ... 127.0.0.1 - - [23/Dec/2026 15:03:51] "POST /api/evaluate HTTP/1.1" 400 -
+ok
+test_size_limit (test_http.HTTPTests.test_size_limit) ... 127.0.0.1 - - [23/Dec/2026 15:03:51] "POST /api/evaluate HTTP/1.1" 413 -
+ok
+test_wrong_content_type_rejected (test_http.HTTPTests.test_wrong_content_type_rejected) ... 127.0.0.1 - - [23/Dec/2026 15:03:51] "POST /api/evaluate HTTP/1.1" 415 -
+ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.573s
+
+OK
